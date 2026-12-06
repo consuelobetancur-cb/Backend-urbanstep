@@ -1,0 +1,154 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CarritoApplication",
+            "request": "launch",
+            "mainClass": "com.example.carrito.CarritoApplication",
+            "projectName": "com.example-carrito"
+        },
+        {
+            "type": "java",
+            "name": "GatewayApplication",
+            "request": "launch",
+            "mainClass": "com.example.gateway.GatewayApplication",
+            "projectName": "gateway"
+        },
+        {
+            "type": "java",
+            "name": "UsuariosApplication",
+            "request": "launch",
+            "mainClass": "com.example.usuarios.UsuariosApplication",
+            "projectName": "usuarios"
+        },
+        {
+            "type": "java",
+            "name": "SoporteApplication",
+            "request": "launch",
+            "mainClass": "com.example.soporte.SoporteApplication",
+            "projectName": "soporte"
+        },
+        {
+            "type": "java",
+            "name": "ResenasApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.resenas.ResenasApplication",
+            "projectName": "resenas"
+        },
+        {
+            "type": "java",
+            "name": "ReportesApplication",
+            "request": "launch",
+            "mainClass": "com.example.reportes.ReportesApplication",
+            "projectName": "reportes"
+        },
+        {
+            "type": "java",
+            "name": "ProductosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.productos.ProductosApplication",
+            "projectName": "productos"
+        },
+        {
+            "type": "java",
+            "name": "PedidoApplication",
+            "request": "launch",
+            "mainClass": "com.example.pedido.PedidoApplication",
+            "projectName": "pedido"
+        },
+        {
+            "type": "java",
+            "name": "PagosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.pagos.PagosApplication",
+            "projectName": "pagos"
+        },
+        {
+            "type": "java",
+            "name": "EnviosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.envios.EnviosApplication",
+            "projectName": "envios"
+        },
+        {
+            "type": "java",
+            "name": "CarritoApplication",
+            "request": "launch",
+            "mainClass": "com.example.carrito.CarritoApplication",
+            "projectName": "carrito"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "GatewayApplication",
+            "request": "launch",
+            "mainClass": "com.example.gateway.GatewayApplication",
+            "projectName": "com.example-gateway"
+        },
+        {
+            "type": "java",
+            "name": "PedidoApplication",
+            "request": "launch",
+            "mainClass": "com.example.pedido.PedidoApplication",
+            "projectName": "com.example-pedido"
+        },
+        {
+            "type": "java",
+            "name": "ReportesApplication",
+            "request": "launch",
+            "mainClass": "com.example.reportes.ReportesApplication",
+            "projectName": "com.example-reportes"
+        },
+        {
+            "type": "java",
+            "name": "UsuariosApplication",
+            "request": "launch",
+            "mainClass": "com.example.usuarios.UsuariosApplication",
+            "projectName": "com.example-usuarios"
+        },
+        {
+            "type": "java",
+            "name": "EnviosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.envios.EnviosApplication",
+            "projectName": "com.tiendazapatillas-envios"
+        },
+        {
+            "type": "java",
+            "name": "PagosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.pagos.PagosApplication",
+            "projectName": "com.tiendazapatillas-pagos"
+        },
+        {
+            "type": "java",
+            "name": "ProductosApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.productos.ProductosApplication",
+            "projectName": "com.tiendazapatillas-productos"
+        },
+        {
+            "type": "java",
+            "name": "ResenasApplication",
+            "request": "launch",
+            "mainClass": "com.tiendazapatillas.resenas.ResenasApplication",
+            "projectName": "com.tiendazapatillas-resenas"
+        },
+        {
+            "type": "java",
+            "name": "SoporteApplication",
+            "request": "launch",
+            "mainClass": "com.example.soporte.SoporteApplication",
+            "projectName": "com.tiendazapatillas-soporte"
+        }
+    ]
+}
